@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi 👋, I'm Dhanashri Balaji Naradwar
 
-<!--
-**dhanashrinaradwar/dhanashrinaradwar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Aspiring Python Developer
 
-Here are some ideas to get you started:
+🎓 Diploma in Computer Engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 I enjoy learning Python and building practical software projects.
+
+---
+
+## 🌱 Currently Learning
+
+- Python
+- SQL
+- Git & GitHub
+- Object-Oriented Programming (OOP)
+
+---
+
+## 💻 Technical Skills
+
+- Python
+- SQL
+- Git & GitHub
+- AWS Fundamentals
+- Android Studio
+- HTML
+- CSS
+
+---
+
+## 🚀 Projects
+
+- JSP Event Management Application
+- Mandala Website
+
+---
+
+## 📫 Connect with Me
+
+- 📧 Email: tanvi20aa18vu@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/dhanashri-naradwar-b72444323
+
+---
+
+⭐ Thank you for visiting my GitHub profile!
