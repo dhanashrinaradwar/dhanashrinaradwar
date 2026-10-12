@@ -2,7 +2,7 @@
 
 ## Aspiring Python Developer
 
-🎓 Diploma in Computer Engineering
+🎓 Pursuing Computer Engineering
 
 💻 I enjoy learning Python and building practical software projects.
 
