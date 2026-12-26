@@ -5,7 +5,7 @@
 
 I'm a Computer Engineering student interested in Python, Machine Learning and practical software development. I enjoy building projects that solve real-world problems and continuously improving my technical skills.
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
 - **Programming:** Python, C++ (Basics)
 - **Machine Learning:** Scikit-learn, Random Forest
@@ -14,7 +14,7 @@ I'm a Computer Engineering student interested in Python, Machine Learning and pr
 - **Web Technologies:** HTML, CSS
 - **Currently Exploring:** LLM Fundamentals, Prompt Engineering, Embeddings and RAG
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 1. AI-Based Predictive Maintenance System
 A machine learning project that predicts machine failures using the AI4I 2020 dataset.
@@ -34,7 +34,7 @@ An application developed to help manage college events.
 
 **Repository:** [Add repository link]
 
-## 🌱 Currently Learning
+##  Currently Learning
 
 - Large Language Models (LLMs)
 - Prompt Engineering
@@ -43,7 +43,7 @@ An application developed to help manage college events.
 - Vector Databases
 
 
-## 🎓 Education
+## Education
 
 **B.E. in Computer Engineering**  
 Bharati Vidyapeeth College of Engineering, Lavale, Pune  
