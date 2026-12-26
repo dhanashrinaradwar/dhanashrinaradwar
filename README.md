@@ -1,5 +1,5 @@
 
-# Hi, I'm Dhanashri! 👋
+# Hi, I'm Dhanashri! 
 
 ### Computer Engineering Student | Aspiring AI/ML Engineer
 
